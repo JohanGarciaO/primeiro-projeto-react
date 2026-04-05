@@ -1,16 +1,179 @@
-# React + Vite
+# 🎬 React Fast & Furious App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicação desenvolvida com **React + Vite** com o objetivo de evoluir um projeto originalmente baseado em HTML/CSS para uma arquitetura moderna, reativa e escalável.
 
-Currently, two official plugins are available:
+Este projeto foi utilizado como prática para aplicar **hooks modernos do React**, boas práticas de componentização e melhoria da experiência do usuário.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Tecnologias utilizadas
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
 
-## Expanding the ESLint configuration
+- Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- CSS3 (sem dependência de frameworks)
+
+- react-photo-album
+
+---
+
+## 🧠 Conceitos aplicados
+
+- Componentização
+
+- Gerenciamento de estado com hooks
+
+- Concorrência no React
+
+- UI otimista
+
+- Tratamento de erros
+
+- Separação de responsabilidades
+
+---
+
+## 📄 Funcionalidades
+
+### 🎬 Página de Filmes
+
+- Grid responsivo de filmes
+
+- Sistema de busca otimizado com:
+  - `useTransition`
+
+  - `isPending` para feedback de carregamento
+
+---
+
+### 📩 Página de Contato
+
+- Formulário com simulação de envio para API
+
+- Implementação com:
+  - `useActionState`
+
+- Feedback visual para:
+  - Envio em andamento
+
+  - Sucesso
+
+  - Falha
+
+---
+
+### 🖼️ Página de Fotos
+
+- Galeria dinâmica utilizando `react-photo-album`
+
+- Layout responsivo e otimizado
+
+---
+
+### 💬 Página de Comentários
+
+- Sistema de comentários com atualização otimista
+
+- Uso de:
+  - `useOptimistic`
+
+- Funcionalidades:
+  - Renderização imediata do comentário
+
+  - Reversão automática em caso de erro
+
+  - Exibição de mensagem de erro
+
+---
+
+## 🎨 Diferenciais de UI/UX
+
+- Interações avançadas usando apenas **CSS**
+  - Efeito hover onde apenas o item ativo fica em destaque
+
+- Navbar com toggle simples:
+  - Controle via estado no React
+
+  - Estilização controlada via CSS
+
+---
+
+## 🧩 Hooks utilizados
+
+- `useState`
+
+- `useRef`
+
+- `useTransition`
+
+- `useActionState`
+
+- `useOptimistic`
+
+---
+
+## ⚙️ Tratamento de erros
+
+- Uso de `try/catch` nas requisições simuladas
+
+- Controle de erro com estado (`useState`)
+
+- Reversão de estado otimista em falhas
+
+---
+
+## 📈 Evolução do projeto
+
+### Antes
+
+- Estrutura baseada em HTML/CSS dentro do React
+
+- Baixo uso de recursos reativos
+
+### Agora
+
+- Aplicação moderna e reativa
+
+- Código mais limpo e organizado
+
+- Melhor experiência do usuário
+
+- Uso consistente de hooks avançados
+
+---
+
+## ▶️ Como executar o projeto
+
+```
+# Clone o repositório
+git clone <url-do-repositorio>
+
+# Acesse a pasta
+cd <nome-do-projeto>
+
+# Instale as dependências
+npm install
+
+# Execute o projeto
+npm run dev
+
+```
+
+---
+
+## 📌 Objetivo
+
+Este projeto foi desenvolvido com foco em:
+
+- Evolução técnica
+
+- Prática de React moderno
+
+- Construção de portfólio
+
+---
+
+## 📄 Licença
+
+Este projeto está sob a licença MIT.
