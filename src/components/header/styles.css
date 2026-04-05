@@ -1,43 +1,97 @@
-@import url('https://fonts.googleapis.com/css2?family=Kdam+Thmor+Pro&display=swap');
-
 header {
-    height: 90px;
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-    background-color: #000;
+  height: 90px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: black;
+  transition: 0.2s;
+}
+
+header.expanded {
+  height: 270px;
 }
 
 nav {
-    width: 60%;
-}
-
-ul {
-    width: 100%;
-    display: flex;
-    justify-content: space-between;
-}
-
-li {
-    list-style: none;
-    color: aliceblue;
-    cursor: pointer;
-    font-size: 19px;
-    transition: .5s;
-    font-family: 'Kdam Thmor Pro', sans-serif;
-}
-
-li:hover {
-    color: #d21617;
+  width: 80%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 #logo {
-    width: 130px;
-    height: auto;
+  filter: invert(1);
+  width: 120px;
+  height: auto;
 }
 
-@media (max-width: 768px){
-    nav {
-        display: none;
-    }
+.btn-toggle-nav {
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+
+.btn-toggle-nav svg {
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  stroke: #d6cdcda9;
+  transition: 0.2s;
+}
+
+.btn-toggle-nav svg:hover {
+  stroke: #fff;
+}
+
+ul {
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+li {
+  list-style: none;
+  color: aliceblue;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: bold;
+  transition: 0.5s;
+  font-family: "Poppins", sans-serif;
+}
+
+li:hover,
+li.active {
+  color: #d21617;
+}
+
+a {
+  text-decoration: none;
+}
+
+@media (max-width: 600px) {
+  ul {
+    display: none;
+  }
+  img {
+    width: 120px;
+  }
+  .btn-toggle-nav {
+    display: flex;
+  }
+  header.expanded {
+    align-items: flex-start;
+    margin-top: 30px;
+  }
+  header.expanded ul {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: absolute;
+    top: 100px;
+    left: 0;
+    padding: 0;
+  }
+  nav {
+    justify-content: space-between;
+  }
 }

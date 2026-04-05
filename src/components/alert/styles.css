@@ -1,0 +1,19 @@
+.alert {
+  padding: 8px;
+  width: 100%;
+  text-align: center;
+  border-radius: 50px;
+  font-weight: bold;
+}
+
+.alert-danger {
+  background-color: rgba(214, 17, 39, 0.3);
+  border: 1px solid #d61127;
+  color: #d61127;
+}
+
+.alert-success {
+  background-color: rgba(40, 167, 69, 0.3);
+  border: 1px solid #28a745;
+  color: #28a745;
+}

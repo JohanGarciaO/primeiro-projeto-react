@@ -1,0 +1,48 @@
+.form-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form-container form {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  row-gap: 30px;
+  font-family: "Poppins", sans-serif;
+}
+
+.form-container form h2 {
+  color: #fff;
+  font-size: 2rem;
+}
+
+.form-container .form-control {
+  width: 100%;
+  height: 25px;
+  background-color: transparent;
+  border: none;
+  border-bottom: 1px solid #4d4a4a;
+  outline: none;
+  font-size: 16px;
+  color: #fff;
+  padding: 5px 12px;
+}
+
+.form-container .form-control:focus {
+  border-color: #fff;
+}
+
+.form-container textarea {
+  height: auto !important;
+}
+
+.container-result {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}

@@ -1,0 +1,25 @@
+.react-photo-album:hover img:not(:hover) {
+  opacity: 0.3;
+}
+
+.react-photo-album img {
+  transition: 0.5s;
+}
+
+.react-photo-album img:hover {
+  scale: 0.98;
+}
+
+.container-photos {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.container-photos .content-photos {
+  width: 80%;
+  min-height: 59vh;
+}

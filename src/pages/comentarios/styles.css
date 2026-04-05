@@ -1,18 +1,100 @@
-@import url('https://fonts.googleapis.com/css2?family=Kdam+Thmor+Pro&display=swap');
-
-.comment-container {
-    width: 100%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    color: #fff;
-    font-family: 'Kdam Thmor Pro', sans-serif;
+.container-comments {
+  width: 100%;
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  font-family: "Poppins", sans-serif;
 }
 
-.comment-content {
-    width: 80%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
+.content-comments {
+  width: 95%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  row-gap: 30px;
+}
+
+.content-comments > h2 {
+  font-weight: bold;
+  font-size: 2rem;
+  align-self: center;
+}
+
+.container-comments form .input-comment {
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  column-gap: 15px;
+}
+
+.container-comments form .input-comment .profile-image {
+  width: auto;
+}
+
+.container-comments form .input-comment .profile-image img {
+  width: 50px;
+  height: 50px;
+}
+
+.container-comments form .input-comment .comment {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  row-gap: 3px;
+}
+
+.container-comments form .input-comment .comment span {
+  font-weight: 500;
+  font-size: 15px;
+}
+
+.container-comments form .input-comment * {
+  width: 50%;
+}
+
+.container-comments form .input-comment input {
+  padding: 5px 0;
+  font-size: 14px;
+}
+
+.container-comments form .input-comment .btn-comment {
+  justify-content: flex-end;
+}
+
+.container-comments form .input-comment input:focus + .btn-comment,
+.container-comments form .input-comment input:valid + .btn-comment {
+  display: flex;
+}
+
+.container-comments form .input-comment .button {
+  height: 40px;
+  width: 120px;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.container-comments .history-comments {
+  display: flex;
+  width: 80%;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  row-gap: 25px;
+}
+
+@media (max-width: 700px) {
+  .content-comments {
+    width: 90%;
+  }
+  .container-comments form .input-comment * {
+    width: 90%;
+  }
+  .container-comments .history-comments {
+    width: 90%;
+  }
 }
